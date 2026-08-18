@@ -46,7 +46,7 @@ Verge is a collaborative music app where users create, share, and curate playlis
 
    The app will be available at `http://localhost:5000`.
 
-More detail on the Spotify integration is in [read-me.md](read-me.md).
+More detail on the Spotify integration is in [spotify-integration.md](spotify-integration.md).
 
 ## Testing
 
@@ -67,4 +67,4 @@ Deployed via Fly.io (`fly.toml`, `Procfile`). See [deployment.md](deployment.md)
 - [roadmap.md](roadmap.md) — project roadmap
 - [srs_doc.md](srs_doc.md) — software requirements specification
 - [deployment.md](deployment.md) — deployment notes
-- [read-me.md](read-me.md) — Spotify API integration notes
+- [spotify-integration.md](spotify-integration.md) — Spotify API integration notes
